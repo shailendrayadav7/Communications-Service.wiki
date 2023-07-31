@@ -1,0 +1,3 @@
+Welcome to the Communications-Service wiki!
+
+A communications service provider wants to develop a set of REST APIs to manage their catalog, orders for consumer and enterprise customers, service provisioning, and enterprise customer information. The project will use Spring Boot for building the APIs and Cucumber for testing with Selenium. Additionally, a CI/CD pipeline will be set up using DevOps tools to automate the build, testing, and deployment processes.
